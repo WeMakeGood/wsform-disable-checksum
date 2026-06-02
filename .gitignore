@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+Thumbs.db
+
+# Editors
+*~
+.idea/
+*.code-workspace
+
+# Claude Code local settings (keep CLAUDE.md tracked)
+.claude/settings.local.json
+
+# Dependencies / build artifacts
+node_modules/
+vendor/
+
+# Distribution archives
+*.zip
+*.tar.gz
